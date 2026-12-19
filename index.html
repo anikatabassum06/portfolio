@@ -157,7 +157,32 @@ footer{border-top:1px solid var(--rule);padding:28px 0 48px;color:var(--muted);f
     <p>More broadly, I aim to connect the mathematical foundations of 
     post-quantum cryptography with the design, implementation, and 
     security analysis of quantum-resistant cryptographic schemes.</p>
-    
+
+    <h3>Quantum error correction</h3>
+      <p>Quantum hardware is noisy, so useful quantum computation depends on error correction. I am interested in how codes such as the repetition code and the surface code protect information, how syndrome measurements reveal errors without destroying the encoded state, and how decoders turn those syndromes into corrections.</p>
+      <p>I learn this by building. My Repetition Code Simulator is a Monte Carlo simulation of 3- and 5-qubit bit-flip codes, and my Surface Code Visualizer shows stabilizer syndrome extraction, non-standard topologies and a heuristic decoder. Both are written in Python and available on GitHub.</p>
+      <p>To deepen the theory, I attended the QMATH Masterclass on Quantum Error Correction and Fault-Tolerance in Copenhagen in August 2026. In December 2026 I joined the IQM Quantum Error Correction School, where the theory met real hardware.</p>
+
+      <h3>QMATH Masterclass on Quantum Error Correction and Fault-Tolerance</h3>
+      <p>In August 2026 I worked through stabilizer codes, the toric code, chain complexes, decoding, fault tolerance and the threshold theorem:</p>
+      <ul>
+      <li><strong>Stabilizer codes:</strong> describing a code by the operators that leave its codewords unchanged.</li>
+      <li><strong>The toric code:</strong> a code whose qubits sit on a lattice, and the starting point for the surface code.</li>
+      <li><strong>Chain complexes:</strong> a mathematical view in which the checks of a code are boundary maps, and the logical qubits come from the homology of the complex.</li>
+      <li><strong>Decoding:</strong> inferring which error occurred from the measured syndrome so it can be corrected.</li>
+      <li><strong>Fault-tolerance:</strong> computing reliably even though gates and measurements are themselves noisy.</li>
+      <li><strong>The threshold theorem:</strong> the result that makes arbitrarily long quantum computation possible below a critical error rate.</li>
+    </ul>
+
+      <h3>IQM Quantum Error Correction School</h3>
+      <p>In December 2026 I took part in IQM’s three-day online school on quantum error correction. The programme covered:</p>
+      <ul>
+        <li><strong>Stabilizer codes:</strong> detecting errors without measuring the data, with hands-on stabilizer circuits.</li>
+        <li><strong>Memory experiments:</strong> running a quantum memory experiment on real IQM hardware.</li>
+        <li><strong>Real-time decoding:</strong> decoder algorithms and the hardware architectures behind them.</li>
+        <li><strong>Logical gates:</strong> lattice surgery and magic state teleportation in the surface code.</li>
+        <li><strong>Code selection and pulse-level tuning:</strong> comparing codes on real machines and optimizing pulses for better QEC performance.</li>
+      </ul>
     <h3>QMATH Masterclass on Quantum Error Correction and Fault-Tolerance</h3>
     <p>In August 2026 I attended this masterclass in Copenhagen. The topics I worked through were:</p>
     <ul>
