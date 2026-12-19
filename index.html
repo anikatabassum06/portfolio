@@ -143,13 +143,21 @@ footer{border-top:1px solid var(--rule);padding:28px 0 48px;color:var(--muted);f
   <section id="interests" class="interest">
     <h2>Research interests</h2>
     <h3>Post-quantum cryptography</h3>
-    <p>Most public-key cryptography in use today, such as RSA and elliptic-curve schemes, relies on problems that Shor’s algorithm solves efficiently on a large quantum computer. Post-quantum cryptography aims to replace these schemes with ones that stay secure against quantum attackers while running on ordinary hardware. NIST has already standardized the first of them, including the lattice-based ML-KEM and ML-DSA and the hash-based SLH-DSA.</p>
-    <p>I am interested in the gap between a secure scheme on paper and a secure system in practice: the security arguments behind the schemes, the cost of implementing them, and the long migration that existing software needs. My work in enterprise software and my coursework on Shor’s algorithm and the hidden subgroup problem let me look at both sides, how the attack works and how the defense is built.</p>
-
-    <h3>Quantum error correction</h3>
-    <p>Quantum hardware is noisy, so useful quantum computation needs error correction. The idea is to encode one logical qubit in many physical qubits and to measure stabilizers, which reveal where errors have occurred without disturbing the encoded information. The threshold theorem says that if physical error rates are low enough, logical errors can be suppressed as far as needed by adding more qubits.</p>
-    <p>I am especially interested in making this practical: codes such as the surface code, the decoders that interpret their measurements, and the software used to simulate them. My Repetition Code Simulator and Surface Code Visualizer were my first steps in this direction.</p>
-
+    <p>My research interests in post-quantum cryptography focus on 
+    lattice-based constructions, provable security, and cryptographic 
+    security in the Quantum Random Oracle Model (QROM), where adversaries 
+    can query random oracles in quantum superposition.</p>
+    
+    <p>My current research project investigates GPV signatures in the 
+    QROM using Rényi divergence. I am particularly interested in 
+    history-free security reductions, oracle distribution switching, 
+    and the limitations of classical security bounds in the presence 
+    of quantum adversaries.</p>
+    
+    <p>More broadly, I aim to connect the mathematical foundations of 
+    post-quantum cryptography with the design, implementation, and 
+    security analysis of quantum-resistant cryptographic schemes.</p>
+    
     <h3>QMATH Masterclass on Quantum Error Correction and Fault-Tolerance</h3>
     <p>In August 2026 I attended this masterclass in Copenhagen. The topics I worked through were:</p>
     <ul>
