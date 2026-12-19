@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Anika Tabassum, MSc student in Quantum Information Science at the University of Copenhagen. Former senior software engineer. Interested in quantum error correction and quantum algorithms.">
+<title>Anika Tabassum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --surface:#f3f6fb; --ink:#1c2533; --muted:#5a6678; --rule:#e2e7ef; --accent:#2c4ea3;
+  --serif:'Newsreader',Georgia,'Times New Roman',serif;
+  --sans:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#10151d;--surface:#18202c;--ink:#e8edf5;--muted:#9aa6b8;--rule:#27313f;--accent:#8fa8f0}
+}
+:root[data-theme="dark"]{--bg:#10151d;--surface:#18202c;--ink:#e8edf5;--muted:#9aa6b8;--rule:#27313f;--accent:#8fa8f0}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.masthead{padding:56px 0 28px}
+.masthead h1{font:500 clamp(2.2rem,5vw,3.2rem)/1.1 var(--serif);margin:0 0 6px;letter-spacing:-0.01em}
+.masthead p{margin:0;color:var(--muted)}
+nav{position:sticky;top:0;z-index:10;background:var(--bg);border-top:3px solid var(--accent);border-bottom:1px solid var(--rule);padding-top:env(safe-area-inset-top,0px)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto}
+nav a{display:block;padding:14px;color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;white-space:nowrap;border-bottom:2px solid transparent}
+nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:48px;align-items:start;padding:56px 0 48px}
+.hero p{margin:0 0 1.1em;max-width:62ch}
+.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:var(--surface);border:1px solid var(--rule);display:grid;place-items:center;font:500 4rem var(--serif);color:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;font-weight:500}
+.btn{display:inline-block;border:1px solid var(--accent);padding:6px 16px;border-radius:3px;text-decoration:none}
+.btn:hover{background:var(--accent);color:var(--bg)}
+section{padding:48px 0;border-top:1px solid var(--rule)}
+h2{font:500 1.9rem/1.2 var(--serif);margin:0 0 24px}
+h3{font:600 1.05rem/1.4 var(--sans);margin:0 0 2px}
+.entry{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 32px;margin-bottom:26px}
+.when{color:var(--muted);font-size:.93rem;padding-top:2px}
+.entry p,.entry ul{margin:6px 0 0;max-width:62ch}
+.entry ul{padding-left:1.1em}
+.sub{color:var(--muted);font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 20px}
+.tags li{border:1px solid var(--rule);border-radius:999px;padding:4px 14px;font-size:.93rem}
+.tags.accent li{border-color:var(--accent);color:var(--accent)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px}
+.proj{border-top:2px solid var(--accent);padding-top:14px}
+.proj p{margin:6px 0 0;font-size:.98rem;color:var(--muted)}
+.pub{max-width:66ch;margin:0}
+.interest h3{font:500 1.3rem/1.3 var(--serif);margin:32px 0 8px}
+.interest h3:first-of-type{margin-top:0}
+.interest p,.interest ul{max-width:62ch;margin:0 0 1em}
+.interest ul{padding-left:1.1em}
+.interest li{margin-bottom:.5em}
+.award{margin-bottom:18px}
+.award a{font-size:.93rem}
+.skill{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;max-width:680px;margin-bottom:22px}
+.skill h3{font-weight:600}
+.skill .lvl{color:var(--accent);font-size:.93rem;font-weight:500;text-align:right}
+.skill .ctx{grid-column:1/-1;color:var(--muted);font-size:.93rem;margin:0}
+.bar{grid-column:1/-1;height:6px;background:var(--rule);border-radius:3px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;width:var(--w);background:var(--accent);border-radius:3px}
+.js .bar i{width:0;transition:width 1s ease}
+.js .in .bar i{width:var(--w)}
+.skill-group{font:600 .95rem var(--sans);color:var(--muted);margin:32px 0 16px}
+@media (prefers-reduced-motion:reduce){.js .bar i{transition:none}}
+.contact dl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px 24px;margin:0}
+.contact dt{color:var(--muted)}
+.contact dd{margin:0}
+footer{border-top:1px solid var(--rule);padding:28px 0 48px;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:28px;padding-top:36px}
+  .portrait{max-width:200px;order:-1}
+  .entry{grid-template-columns:1fr;gap:2px}
+  .masthead{padding-top:36px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap masthead">
+  <h1>Anika Tabassum</h1>
+  <p>MSc student in Quantum Information Science, University of Copenhagen</p>
+</header>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Quantum work</a></li>
+      <li><a href="#interests">Research interests</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publication">Publication</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="hero" id="about">
+    <div>
+      <p>I am a Master’s student in Quantum Information Science, pursuing a joint degree at the University of Copenhagen and the Technical University of Denmark (DTU). Before this, I spent five years as a Senior Software Engineer at Southtech Limited, building enterprise applications in Java and Spring, Power BI dashboards, and ETL and data warehousing solutions.</p>
+      <p>My move into quantum began with curiosity: how can we protect fragile quantum information from errors, what can quantum algorithms do that classical ones cannot, and how can quantum mechanics generate true randomness?</p>
+      <p>My research interests are post-quantum cryptography, quantum information theory, quantum error correction and fault-tolerant quantum computing. Where am I headed? Research where cryptography, mathematics and computer science meet, helping make quantum-era technology something people can trust.</p>
+      <div class="links">
+        <a class="btn" href="content/Resume_Anika%20Tabassum.pdf">Download CV</a>
+        <a href="https://github.com/anikatabassum06">GitHub</a>
+        <a href="https://www.linkedin.com/in/anika-tabassum-99592a183">LinkedIn</a>
+      </div>
+    </div>
+    <img class="portrait" src="content/Picture.png" alt="Anika Tabassum">
+  </div>
+
+  <section id="research">
+    <h2>Quantum work</h2>
+    <ul class="tags accent">
+      <li>Quantum error correction</li><li>Fault-tolerant quantum computing</li><li>Quantum algorithms</li><li>Quantum randomness</li>
+    </ul>
+    <div class="cols">
+      <div class="proj">
+        <h3>Surface Code Visualizer</h3>
+        <p>An independent Python project for visualizing surface code quantum error correction.</p>
+        <p><a href="https://github.com/anikatabassum06">View on GitHub</a></p>
+      </div>
+      <div class="proj">
+        <h3>Repetition Code Simulator</h3>
+        <p>An independent Python simulator for the quantum repetition code.</p>
+        <p><a href="https://github.com/anikatabassum06">View on GitHub</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="interests" class="interest">
+    <h2>Research interests</h2>
+    <h3>Post-quantum cryptography</h3>
+    <p>Most public-key cryptography in use today, such as RSA and elliptic-curve schemes, relies on problems that Shor’s algorithm solves efficiently on a large quantum computer. Post-quantum cryptography aims to replace these schemes with ones that stay secure against quantum attackers while running on ordinary hardware. NIST has already standardized the first of them, including the lattice-based ML-KEM and ML-DSA and the hash-based SLH-DSA.</p>
+    <p>I am interested in the gap between a secure scheme on paper and a secure system in practice: the security arguments behind the schemes, the cost of implementing them, and the long migration that existing software needs. My work in enterprise software and my coursework on Shor’s algorithm and the hidden subgroup problem let me look at both sides, how the attack works and how the defense is built.</p>
+
+    <h3>Quantum error correction</h3>
+    <p>Quantum hardware is noisy, so useful quantum computation needs error correction. The idea is to encode one logical qubit in many physical qubits and to measure stabilizers, which reveal where errors have occurred without disturbing the encoded information. The threshold theorem says that if physical error rates are low enough, logical errors can be suppressed as far as needed by adding more qubits.</p>
+    <p>I am especially interested in making this practical: codes such as the surface code, the decoders that interpret their measurements, and the software used to simulate them. My Repetition Code Simulator and Surface Code Visualizer were my first steps in this direction.</p>
+
+    <h3>QMATH Masterclass on Quantum Error Correction and Fault-Tolerance</h3>
+    <p>In August 2026 I attended this masterclass in Copenhagen. The topics I worked through were:</p>
+    <ul>
+      <li><strong>Stabilizer codes:</strong> describing a code by the operators that leave its codewords unchanged.</li>
+      <li><strong>The toric code:</strong> a code whose qubits sit on a lattice, and the starting point for the surface code.</li>
+      <li><strong>Chain complexes:</strong> a mathematical view in which the checks of a code are boundary maps, and the logical qubits come from the homology of the complex.</li>
+      <li><strong>Decoding:</strong> inferring which error occurred from the measured syndrome so it can be corrected.</li>
+      <li><strong>Fault-tolerance:</strong> computing reliably even though gates and measurements are themselves noisy.</li>
+      <li><strong>The threshold theorem:</strong> the result that makes arbitrarily long quantum computation possible below a critical error rate.</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="when">Sep 2025 to present</div>
+      <div>
+        <h3>MSc, Quantum Information Science</h3>
+        <div class="sub">University of Copenhagen, joint program with DTU</div>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">Jan 2015 to Dec 2018</div>
+      <div>
+        <h3>BSc, Computer Science and Engineering</h3>
+        <div class="sub">East West University, Magna Cum Laude</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="awards">
+    <h2>Honours and awards</h2>
+    <div class="entry award">
+      <div class="when">2025</div>
+      <div><h3>IQIS Best Poster Prize</h3><div class="sub">Technical University of Denmark</div><p><a href="certificates/iqis-2025.jpg">View certificate</a></p></div>
+    </div>
+    <div class="entry award">
+      <div class="when">2019</div>
+      <div><h3>Magna Cum Laude</h3><div class="sub">East West University</div><p><a href="certificates/magna-cum-laude.jpg">View certificate</a></p></div>
+    </div>
+    <div class="entry award">
+      <div class="when">2018</div>
+      <div><h3>Merit Scholarship</h3><div class="sub">East West University</div><p><a href="certificates/merit-scholarship.jpg">View certificate</a></p></div>
+    </div>
+    <div class="entry award">
+      <div class="when">2017</div>
+      <div><h3>Dean’s List</h3><div class="sub">East West University</div><p><a href="certificates/deans-list.jpg">View certificate</a></p></div>
+    </div>
+    <div class="entry award">
+      <div class="when">2016</div>
+      <div><h3>Medha Lalon Scholarship</h3><div class="sub">East West University</div><p><a href="certificates/medha-lalon.jpg">View certificate</a></p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="when">Jul 2019 to Jul 2024</div>
+      <div>
+        <h3>Senior Software Engineer</h3>
+        <div class="sub">Southtech Limited</div>
+        <ul>
+          <li>Built and maintained enterprise systems in Java with Spring MVC and Spring Boot, including release management and unit testing with JUnit.</li>
+          <li>Developed a business intelligence tool, and designed financial reports and dashboards in Power BI.</li>
+          <li>Designed ETL processes, data warehousing and data archival, and optimized database performance in SQL and PostgreSQL.</li>
+          <li>Maintained the Power BI gateway for on-premises data access.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">Apr 2019 to Jun 2019</div>
+      <div><h3>Java Trainee</h3><div class="sub">Southtech Limited</div></div>
+    </div>
+    <div class="entry">
+      <div class="when">Sep 2017 to Mar 2019</div>
+      <div>
+        <h3>Teaching Assistant</h3>
+        <div class="sub">East West University, graduate (2019) and undergraduate (2017 to 2018)</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publication">
+    <h2>Publication</h2>
+    <p class="pub">A. Tabassum, I. Nady and M. Rezwanul Huq, “Mathematical Formulation and Implementation of Query Inversion Techniques in RDBMS for Tracking Data Provenance,” 2019 7th International Conference on Information and Communication Technology (ICoICT), Kuala Lumpur, Malaysia, pp. 1 to 6. <a href="https://ieeexplore.ieee.org/abstract/document/8835290/">IEEE Xplore</a></p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub" style="max-width:62ch;margin-top:-8px">Bars show my confidence in each area, with the evidence next to it.</p>
+    <div id="skillbars">
+      <div class="skill-group" style="margin-top:8px">Quantum and scientific computing</div>
+      <div class="skill" role="group">
+        <h3>Python</h3><span class="lvl">Proficient</span>
+        <div class="bar" style="--w:75%" aria-hidden="true"><i></i></div>
+        <p class="ctx">Surface code visualizer and repetition code simulator</p>
+      </div>
+      <div class="skill" role="group">
+        <h3>Qiskit</h3><span class="lvl">Working knowledge</span>
+        <div class="bar" style="--w:65%" aria-hidden="true"><i></i></div>
+        <p class="ctx">Used to build QREntropy, a quantum random number generator framework</p>
+      </div>
+      <div class="skill-group">Software engineering</div>
+      <div class="skill" role="group">
+        <h3>Java, Spring MVC, Spring Boot, Web APIs</h3><span class="lvl">Advanced</span>
+        <div class="bar" style="--w:85%" aria-hidden="true"><i></i></div>
+        <p class="ctx">Five years of production systems at Southtech</p>
+      </div>
+      <div class="skill" role="group">
+        <h3>OOP, design patterns</h3><span class="lvl">Proficient</span>
+        <div class="bar" style="--w:80%" aria-hidden="true"><i></i></div>
+        <p class="ctx">Applied across enterprise codebases, with JUnit testing</p>
+      </div>
+      <div class="skill" role="group">
+        <h3>AWS, DevOps</h3><span class="lvl">Working knowledge</span>
+        <div class="bar" style="--w:60%" aria-hidden="true"><i></i></div>
+        <p class="ctx">Release management and deployment support</p>
+      </div>
+      <div class="skill-group">Data and business intelligence</div>
+      <div class="skill" role="group">
+        <h3>Power BI, DAX</h3><span class="lvl">Advanced</span>
+        <div class="bar" style="--w:90%" aria-hidden="true"><i></i></div>
+        <p class="ctx">Financial dashboards and reports, gateway administration</p>
+      </div>
+      <div class="skill" role="group">
+        <h3>SQL, PostgreSQL</h3><span class="lvl">Advanced</span>
+        <div class="bar" style="--w:85%" aria-hidden="true"><i></i></div>
+        <p class="ctx">ETL, data warehousing and performance tuning</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:anika.ewucse@gmail.com">anika.ewucse@gmail.com</a></dd>
+      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/anika-tabassum-99592a183">anika-tabassum</a></dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/anikatabassum06">anikatabassum06</a></dd>
+      <dt>Location</dt><dd>Copenhagen, Denmark</dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Anika Tabassum</div>
+</footer>
+<script>
+(function(){
+  var el=document.getElementById('skillbars');
+  if(!el||!('IntersectionObserver' in window)){return;}
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(e){
+    if(e[0].isIntersecting){el.classList.add('in');io.disconnect();}
+  },{threshold:0.2});
+  io.observe(el);
+})();
+</script>
+</body>
+</html>
